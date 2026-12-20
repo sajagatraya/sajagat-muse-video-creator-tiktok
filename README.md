@@ -1,40 +1,6 @@
-# SAJAGAT VIDEO CREATOR — TikTok
+# SAJAGAT VIDEO CREATOR — TikTok v1.1.0
 
-**⬇️ [Download di sini](https://github.com/pribadimartabat2/sajagat-muse-video-creator-tiktok/archive/refs/heads/main.zip)**
-
-Unduh file ZIP dari tautan di atas, lalu berikan/unggah file ZIP itu ke Muse dan minta Muse memasang serta memakainya mengikuti bagian **Cara Menggunakan dengan Muse** di README ini.
-
-**Nama resmi:** SAJAGAT VIDEO CREATOR — TikTok
-
-**Jenis:** SKILL — skill untuk Muse (ada `SKILL.md`), berisi alur kerja, konstitusi, dan referensi kasus. Ini bukan program yang dijalankan sendiri; skill ini yang memandu Muse bekerja.
-
-**Fungsi:** Memandu Muse membuat video AI untuk TikTok dari prompt sampai hasil akhir: menulis prompt enam bagian yang ditunjukkan dan disetujui pengguna dulu, menjaga deskripsi karakter verbatim, menyambung video panjang per segmen dengan kontinuitas frame-akhir + snapshot, memverifikasi hasil dengan ekstraksi frame, dan menerapkan ATURAN TERKUNCI SAJAGAT (format portrait TikTok, tanpa musik secara default, disiplin bibir satu pembicara, dan aturan terkunci lainnya di `SKILL.md`). Skill ini dibangun di atas Muse Video Prompt Skill (MIT, lihat `LICENSE`) yang dipertahankan apa adanya, ditambah lapisan aturan SAJAGAT.
-
-## Isi Paket
-
-| Isi | Untuk apa |
-|---|---|
-| `SKILL.md` | File utama skill: alur kerja + ATURAN TERKUNCI SAJAGAT yang mengikat siapa pun yang memakai paket ini |
-| `CONSTITUTION.md` | Konstitusi desain skill (kejujuran, hasil akhir, loop pendek) |
-| `README.md` | Penjelasan paket (isi asli ada di bawah bagian ini) |
-| `references/` | Pengetahuan pendukung: template prompt enam bagian, catatan kemampuan model, konsistensi karakter, dialog, alur stitching, integrasi, dan pustaka kasus (`references/cases/`) |
-| `bin/extract_frames.py` | Alat bantu mengekstrak frame dari video untuk verifikasi |
-| `LICENSE` | Lisensi MIT dari skill dasar |
-
-## Cara Menggunakan dengan Muse
-
-1. Unduh ZIP paket ini (tombol download di atas), lalu berikan/unggah file ZIP itu ke Muse.
-2. Minta Muse memakai paket ini sebagai skill: file masuknya adalah `SKILL.md`. Paket ini tidak menulis cara pasang khusus Muse selain format skill itu sendiri — jadi langkah jujurnya: berikan ZIP-nya ke Muse dan minta Muse membaca `SKILL.md` lebih dulu, lalu mengikuti alur di dalamnya.
-3. Sampaikan video TikTok yang Anda mau. Sesuai aturan skill ini, Muse akan menulis prompt enam bagian dan **menunjukkannya kepada Anda untuk disetujui dulu** sebelum membuat video; video panjang dipecah per segmen dan disambung dengan kontinuitas frame-akhir + snapshot; setiap hasil diverifikasi dengan ekstraksi frame, dan hal yang tidak bisa diperiksa Muse (audio, lip-sync) akan dinyatakan terus terang untuk Anda periksa sendiri.
-
-Contoh permintaan yang bisa Anda ketik ke Muse:
-
-- *"Pakai skill SAJAGAT VIDEO CREATOR — TikTok ini. Buatkan video TikTok portrait tentang [tema saya]. Ikuti SKILL.md dan aturan terkunci SAJAGAT: tunjukkan prompt enam bagiannya dulu, saya setujui baru dibuat."*
-- *"Pakai skill ini untuk membuat video TikTok 30 detik: pecah per segmen sesuai alur stitching di skill, lalu tunjukkan hasil cek frame-nya ke saya."*
-
----
-
-# SAJAGAT VIDEO CREATOR — TikTok
+**Durasi bawaan 20–30 detik (maksimal 30; 2–3 segmen × ±10 detik)** demi hemat kuota/limit generator video Muse — 20 detik untuk yang ringkas. Lebih panjang dari 30 detik hanya bila pengguna eksplisit meminta; jangan jadikan 60 detik/1 menit bawaan. Aturan lengkapnya di `SKILL.md` aturan terkunci SAJAGAT nomor 11.
 
 Paket skill ini adalah skill dasar **Muse Video Prompt Skill** (MIT, lihat LICENSE) yang dipertahankan apa adanya, ditambah **ATURAN TERKUNCI SAJAGAT** di `SKILL.md`: prompt disetujui pengguna dulu, deskripsi karakter verbatim, kontinuitas frame-akhir + snapshot, tanpa musik secara default, sambungan crossfade, cek frame wajib, blind spot audio/lip-sync dinyatakan, pengiriman file + hash terbaca, format portrait TikTok, dan disiplin bibir satu-pembicara untuk adegan dialog banyak karakter. Aturan terkunci itu mengikat siapa pun yang memakai paket ini.
 
